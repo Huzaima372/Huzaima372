@@ -8,11 +8,9 @@
 <br/>
 
 <!-- AI/ML "hovering brain" logo -->
-<img src="https://user-images.githubusercontent.com/74038190/212749726-d36b8253-74bb-4509-870d-e29ed3b8ff4a.gif" width="120"/>
+<img src="https://user-images.githubusercontent.com/74038190/212749726-d36b8253-74bb-4509-870d-e29ed3b8ff4a.gif" width="520"/>
 
 <!-- Floating tech-stack icons -->
-<img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" width="420"/>
-
 <br/>
 
 <a href="https://www.linkedin.com/in/huzaimaaneeq/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
