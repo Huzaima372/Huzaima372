@@ -1,26 +1,21 @@
 <!-- ================= HERO BANNER ================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0AA8F7,100:6C63FF&height=220&section=header&text=Huzaima%20Aneeq&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Machine%20Learning%20Engineer%20%7C%20AI%20Enthusiast%20%7C%20Problem%20Solver&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16181B,100:6C0E2F&height=220&section=header&text=Huzaima%20Aneeq&fontSize=55&fontColor=FCFAF9&animation=fadeIn&fontAlignY=35&desc=Machine%20Learning%20Engineer%20%7C%20AI%20Enthusiast%20%7C%20Problem%20Solver&descAlignY=55&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0AA8F7&center=true&vCenter=true&width=750&lines=Machine+Learning+Engineer;3%2B+Internships+%7C+Deployed+AI+Apps;Deep+Learning+%2F+Computer+Vision+%2F+NLP;Building+Production-Ready+AI+Systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6C0E2F&center=true&vCenter=true&width=750&lines=Machine+Learning+Engineer;3%2B+Internships+%7C+Deployed+AI+Apps;Deep+Learning+%2F+Computer+Vision+%2F+NLP;Building+Production-Ready+AI+Systems" alt="Typing SVG" />
 
 <br/>
 
-<!-- AI/ML "hovering brain" logo -->
-<img src="https://user-images.githubusercontent.com/74038190/212749726-d36b8253-74bb-4509-870d-e29ed3b8ff4a.gif" width="520"/>
-
-<!-- Floating tech-stack icons -->
-<br/>
-
-<a href="https://www.linkedin.com/in/huzaimaaneeq/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://huggingface.co/huzaima372/spaces"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/></a>
-<a href="mailto:huzaimaaneeq335@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/Huzaima372"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://huzaima-aneeq.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-16181B?style=for-the-badge&logo=googlechrome&logoColor=CBEFB6"/></a>
+<a href="https://www.linkedin.com/in/huzaimaaneeq/"><img src="https://img.shields.io/badge/LinkedIn-6C0E2F?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://huggingface.co/huzaima372/spaces"><img src="https://img.shields.io/badge/Hugging%20Face-16181B?style=for-the-badge&logo=huggingface&logoColor=FFD21E"/></a>
+<a href="mailto:huzaimaaneeq335@gmail.com"><img src="https://img.shields.io/badge/Email-6C0E2F?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/Huzaima372"><img src="https://img.shields.io/badge/GitHub-16181B?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=huzaima372&color=0AA8F7&style=flat-square&label=Profile+Views)
+![Profile Views](https://komarev.com/ghpvc/?username=huzaima372&color=6C0E2F&style=flat-square&label=Profile+Views)
 
 </div>
 
@@ -28,19 +23,20 @@
 
 ## 🧠 About Me
 
-Final-year **Computer Science** student with a strong foundation in programming, object-oriented concepts, data structures, and databases. Hands-on experience gained through **multiple internships**, academic projects, and certified online courses. Actively developing skills in **Machine Learning and Deep Learning**, with experience deploying real-world applications, and seeking opportunities to apply technical knowledge in practical, project-driven environments.
+Machine Learning Engineer and **Computer Science graduate of the University of Narowal (2026)**, with a strong foundation in programming, object-oriented concepts, data structures, and databases. Hands-on experience gained through **3 internships**, a full-stack final year project, and certified online courses. Actively building production-ready **Machine Learning and Deep Learning** systems, with several real-world applications already deployed and public.
 
 - 📍 Marjal PO, Tehsil Zafarwal, Narowal, Punjab, Pakistan
 - 📞 +92 331 6947187
 - 📧 huzaimaaneeq335@gmail.com
-- 🎓 Final-year BS Computer Science student
+- 🎓 BS Computer Science, University of Narowal — Graduate (2026)
+- 🌐 Portfolio: [huzaima-aneeq.vercel.app](https://huzaima-aneeq.vercel.app/)
 - 🔭 Currently focused on Machine Learning, Deep Learning & real-world AI deployment
 
 ---
 
 ## 🖼️ Gallery
 
-> My banner GIF wasn't rendering reliably for everyone, so here's a static icon gallery of my core stack instead — always loads, no broken-image icon.
+> A static icon gallery of my core stack — always loads, no broken-image icon.
 
 <div align="center">
 
@@ -68,6 +64,18 @@ Final-year **Computer Science** student with a strong foundation in programming,
 ---
 
 ## 🚀 Featured Projects
+
+### 🩺 Medical Diagnostic Intelligence (MDI) — Final Year Project
+Full-stack AI diagnostic platform · University of Narowal
+
+- Architected a full-stack AI diagnostic platform (React + Vite + Tailwind frontend, Django REST Framework + JWT-secured backend) integrating two custom CNN models for medical image diagnosis
+- Built a brain MRI tumor classifier (MobileNetV2 + SMOTE + Grad-CAM, 96.4% accuracy) and a kidney CT classifier (ResNet50 + Focal Loss + Grad-CAM, 98.8% accuracy), each across 5 diagnostic classes
+- Designed a 3-layer invalid-scan detection pipeline (image quality checks, modality cross-validation, confidence-entropy thresholding) to reject out-of-distribution scans before diagnosis
+- Developed a Retrieval-Augmented Generation (RAG) medical chatbot using FAISS, LangChain and Llama 3.2, plus automated PDF clinical report generation with Grad-CAM visualizations
+
+`React` `Django REST Framework` `TensorFlow` `FAISS` `LangChain` `JWT`
+
+---
 
 ### 👁 Human Eye Disease Prediction
 **[🤗 Live Demo — Hugging Face Spaces](https://huggingface.co/spaces/huzaima372/Human_Eye_Disease_Prediction)**
@@ -306,7 +314,7 @@ GitHub Pages (`huzaima372.github.io`)
 </table>
 </div>
 
-> 📝 Coursera doesn't expose a direct image URL for certificates, so these show as clickable credential badges rather than photo thumbnails. If you'd like actual certificate screenshots in this gallery, download the PDFs/images from Coursera, upload them to a folder in this repo (e.g. `assets/certificates/`), and I can wire each one in as a real embedded image.
+> 📝 Coursera doesn't expose a direct image URL for certificates, so these show as clickable credential badges rather than photo thumbnails. Full certificate gallery (12 certs — internships + course completions) is on the [portfolio site](https://huzaima-aneeq.vercel.app/#certifications).
 
 ---
 
@@ -317,8 +325,8 @@ GitHub Pages (`huzaima372.github.io`)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-16181B?style=for-the-badge&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-6C0E2F?style=for-the-badge&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
@@ -326,9 +334,9 @@ GitHub Pages (`huzaima372.github.io`)
 **Computer Vision & Core CS**
 
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![CNN](https://img.shields.io/badge/CNN-4B8BBE?style=for-the-badge&logoColor=white)
-![Transfer Learning](https://img.shields.io/badge/Transfer%20Learning-6C63FF?style=for-the-badge&logoColor=white)
-![OOP](https://img.shields.io/badge/OOP-3776AB?style=for-the-badge&logoColor=white)
+![CNN](https://img.shields.io/badge/CNN-16181B?style=for-the-badge&logoColor=white)
+![Transfer Learning](https://img.shields.io/badge/Transfer%20Learning-6C0E2F?style=for-the-badge&logoColor=white)
+![OOP](https://img.shields.io/badge/OOP-16181B?style=for-the-badge&logoColor=white)
 
 **Tools**
 
@@ -344,8 +352,9 @@ GitHub Pages (`huzaima372.github.io`)
 
 <div align="center">
 
-![English](https://img.shields.io/badge/English-Fluent-0AA8F7?style=for-the-badge&logo=googletranslate&logoColor=white)
-![Urdu](https://img.shields.io/badge/Urdu-Fluent-6C63FF?style=for-the-badge&logo=googletranslate&logoColor=white)
+![English](https://img.shields.io/badge/English-Fluent-6C0E2F?style=for-the-badge&logo=googletranslate&logoColor=white)
+![Urdu](https://img.shields.io/badge/Urdu-Native-16181B?style=for-the-badge&logo=googletranslate&logoColor=white)
+![Punjabi](https://img.shields.io/badge/Punjabi-Native-6C0E2F?style=for-the-badge&logo=googletranslate&logoColor=white)
 
 </div>
 
@@ -357,12 +366,12 @@ GitHub Pages (`huzaima372.github.io`)
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Huzaima372&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Huzaima372&layout=compact&theme=tokyonight&hide_border=true" width="35%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Huzaima372&show_icons=true&hide_border=true&count_private=true&bg_color=16181B&title_color=CBEFB6&icon_color=6C0E2F&text_color=EDEAE8" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Huzaima372&layout=compact&hide_border=true&bg_color=16181B&title_color=CBEFB6&text_color=EDEAE8" width="35%"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Huzaima372&theme=tokyonight&hide_border=true" width="49%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Huzaima372&hide_border=true&background=16181B&ring=6C0E2F&fire=6C0E2F&currStreakLabel=CBEFB6&sideLabels=EDEAE8&currStreakNum=EDEAE8&sideNums=EDEAE8&dates=8A8F94" width="49%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Huzaima372&theme=tokyo-night&hide_border=true" width="97%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Huzaima372&hide_border=true&bg_color=16181B&color=6C0E2F&line=6C0E2F&point=CBEFB6&area=true&area_color=6C0E2F" width="97%"/>
 
 </div>
 
@@ -370,7 +379,7 @@ GitHub Pages (`huzaima372.github.io`)
 <summary><b>🏆 GitHub Trophies</b></summary>
 <br>
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Huzaima372&theme=tokyonight&no-frame=true&row=1&column=7"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Huzaima372&no-frame=true&row=1&column=7&title_color=CBEFB6&icon_color=6C0E2F&background_color=16181B"/>
 </div>
 </details>
 
@@ -380,10 +389,11 @@ GitHub Pages (`huzaima372.github.io`)
 
 <div align="center">
 
-<a href="https://github.com/Huzaima372"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/huzaimaaneeq/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://huggingface.co/huzaima372/spaces"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/></a>
-<a href="mailto:huzaimaaneeq335@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://huzaima-aneeq.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-16181B?style=for-the-badge&logo=googlechrome&logoColor=CBEFB6"/></a>
+<a href="https://github.com/Huzaima372"><img src="https://img.shields.io/badge/GitHub-16181B?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/huzaimaaneeq/"><img src="https://img.shields.io/badge/LinkedIn-6C0E2F?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://huggingface.co/huzaima372/spaces"><img src="https://img.shields.io/badge/Hugging%20Face-16181B?style=for-the-badge&logo=huggingface&logoColor=FFD21E"/></a>
+<a href="mailto:huzaimaaneeq335@gmail.com"><img src="https://img.shields.io/badge/Email-6C0E2F?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
@@ -393,4 +403,4 @@ GitHub Pages (`huzaima372.github.io`)
 <em>"Building intelligent systems, one model at a time."</em>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:0AA8F7&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C0E2F,100:16181B&height=100&section=footer"/>
