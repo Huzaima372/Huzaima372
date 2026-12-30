@@ -25,7 +25,7 @@
 
 Machine Learning Engineer and **Computer Science graduate of the University of Narowal (2026)**, with a strong foundation in programming, object-oriented concepts, data structures, and databases. Hands-on experience gained through **3 internships**, a full-stack final year project, and certified online courses. Actively building production-ready **Machine Learning and Deep Learning** systems, with several real-world applications already deployed and public.
 
-- 📍 Marjal PO, Tehsil Zafarwal, Narowal, Punjab, Pakistan
+- 📍 Lahore, Pakistan · Available for remote work
 - 📞 +92 331 6947187
 - 📧 huzaimaaneeq335@gmail.com
 - 🎓 BS Computer Science, University of Narowal — Graduate (2026)
