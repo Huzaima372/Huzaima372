@@ -7,7 +7,7 @@
 
 <br/>
 
-<a href="https://huzaima-aneeq.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-16181B?style=for-the-badge&logo=googlechrome&logoColor=CBEFB6"/></a>
+<a href="https://huzaima.aneeqorax.site/"><img src="https://img.shields.io/badge/Portfolio-16181B?style=for-the-badge&logo=googlechrome&logoColor=CBEFB6"/></a>
 <a href="https://www.linkedin.com/in/huzaimaaneeq/"><img src="https://img.shields.io/badge/LinkedIn-6C0E2F?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://huggingface.co/huzaima372/spaces"><img src="https://img.shields.io/badge/Hugging%20Face-16181B?style=for-the-badge&logo=huggingface&logoColor=FFD21E"/></a>
 <a href="mailto:huzaimaaneeq335@gmail.com"><img src="https://img.shields.io/badge/Email-6C0E2F?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -29,7 +29,8 @@ Machine Learning Engineer and **Computer Science graduate of the University of N
 - 📞 +92 331 6947187
 - 📧 huzaimaaneeq335@gmail.com
 - 🎓 BS Computer Science, University of Narowal — Graduate (2026)
-- 🌐 Portfolio: [huzaima-aneeq.vercel.app](https://huzaima-aneeq.vercel.app/)
+- 🌐 Portfolio: [huzaima.aneeqorax.site](https://huzaima.aneeqorax.site/)
+- 🏢 Agency: [ANEEQORAX](https://aneeqorax.site/) — web development, custom business software, AI and automation services for clients remotely.
 - 🔭 Currently focused on Machine Learning, Deep Learning & real-world AI deployment
 
 ---
@@ -314,7 +315,7 @@ GitHub Pages (`huzaima372.github.io`)
 </table>
 </div>
 
-> 📝 Coursera doesn't expose a direct image URL for certificates, so these show as clickable credential badges rather than photo thumbnails. Full certificate gallery (12 certs — internships + course completions) is on the [portfolio site](https://huzaima-aneeq.vercel.app/#certifications).
+> 📝 Coursera doesn't expose a direct image URL for certificates, so these show as clickable credential badges rather than photo thumbnails. Full certificate gallery (12 certs — internships + course completions) is on the [portfolio site](https://huzaima.aneeqorax.site/).
 
 ---
 
@@ -389,7 +390,7 @@ GitHub Pages (`huzaima372.github.io`)
 
 <div align="center">
 
-<a href="https://huzaima-aneeq.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-16181B?style=for-the-badge&logo=googlechrome&logoColor=CBEFB6"/></a>
+<a href="https://huzaima.aneeqorax.site/"><img src="https://img.shields.io/badge/Portfolio-16181B?style=for-the-badge&logo=googlechrome&logoColor=CBEFB6"/></a>
 <a href="https://github.com/Huzaima372"><img src="https://img.shields.io/badge/GitHub-16181B?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/huzaimaaneeq/"><img src="https://img.shields.io/badge/LinkedIn-6C0E2F?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://huggingface.co/huzaima372/spaces"><img src="https://img.shields.io/badge/Hugging%20Face-16181B?style=for-the-badge&logo=huggingface&logoColor=FFD21E"/></a>
