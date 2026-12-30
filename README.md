@@ -31,6 +31,7 @@ Machine Learning Engineer and **Computer Science graduate of the University of N
 - 🎓 BS Computer Science, University of Narowal — Graduate (2026)
 - 🌐 Portfolio: [huzaima.aneeqorax.site](https://huzaima.aneeqorax.site/)
 - 🏢 Agency: [ANEEQORAX](https://aneeqorax.site/) — web development, custom business software, AI and automation services for clients remotely.
+- 🧮 For businesses in Narowal, I built a [free PKR software quote calculator](https://aneeqorax.site/narowal/#calculator) to compare setup fees, monthly support and annual costs.
 - 🔭 Currently focused on Machine Learning, Deep Learning & real-world AI deployment
 
 ---
